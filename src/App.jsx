@@ -72,6 +72,11 @@ export default function App() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
+  const handleGiftInteract = () => {
+    soundEngine.startMusic();
+    setIsMusicPlaying(true);
+  };
+
   const handleToggleMusic = () => {
     const playing = soundEngine.toggle();
     setIsMusicPlaying(playing);
@@ -108,7 +113,7 @@ export default function App() {
               {currentScene === 0 && (
                 <OpeningGiftScene
                   onComplete={() => goToScene(1)}
-                  onFirstInteract={() => soundEngine.ensureContext()}
+                  onFirstInteract={handleGiftInteract}
                 />
               )}
               {currentScene === 1 && <HeroScene onNext={() => goToScene(2)} />}
