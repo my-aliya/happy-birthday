@@ -38,7 +38,7 @@ class SoundEngine {
   ensureAudioElement() {
     if (typeof window === 'undefined') return null;
     if (!this.audioEl) {
-      this.audioEl = new Audio('/music.mp3');
+      this.audioEl = new Audio(`${import.meta.env.BASE_URL}music.mp3`);
       this.audioEl.loop = true;
       this.audioEl.preload = 'metadata';
       this.audioEl.volume = 0.55;

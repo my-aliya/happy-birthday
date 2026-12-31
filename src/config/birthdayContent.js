@@ -5,6 +5,8 @@
  * Everything across the website reads directly from this single file.
  */
 
+const asset = (file) => `${import.meta.env.BASE_URL}images/${file}`;
+
 export const birthdayContent = {
   recipient: {
     name: 'Aliya',
@@ -19,10 +21,10 @@ export const birthdayContent = {
     loadingSubtext: 'Gathering sparkles, wishes & a little bit of magic',
   },
   assets: {
-    giftArt: '/images/crystal-gift.jpg',
-    cakeArt: '/images/birthday-cake.jpg',
-    gardenArt: '/images/night-garden.jpg',
-    envelopeArt: '/images/love-envelope.jpg',
+    giftArt: asset('crystal-gift.jpg'),
+    cakeArt: asset('birthday-cake.jpg'),
+    gardenArt: asset('night-garden.jpg'),
+    envelopeArt: asset('love-envelope.jpg'),
   },
   opening: {
     greeting: 'Hey Aliya!',
@@ -99,7 +101,7 @@ export const birthdayContent = {
         title: 'A Moment to Frame',
         caption: 'Reserved for a snapshot that always makes you laugh.',
         note: 'You can swap this placeholder in birthdayContent.js with a favorite photo whenever you like.',
-        image: '/images/birthday-cake.jpg',
+        image: asset('birthday-cake.jpg'),
         rotation: '-2deg',
       },
       {
@@ -108,7 +110,7 @@ export const birthdayContent = {
         title: 'Soft & Golden Light',
         caption: 'For the calm little afternoons that feel like magic.',
         note: 'Add a favorite candid photo, date, or inside joke right here to personalize this keepsake.',
-        image: '/images/crystal-gift.jpg',
+        image: asset('crystal-gift.jpg'),
         rotation: '1.8deg',
       },
       {
@@ -117,7 +119,7 @@ export const birthdayContent = {
         title: 'Under the Same Sky',
         caption: 'Here is to every memory still waiting to happen.',
         note: 'A gentle placeholder for future adventures, favorite places, and unforgettable memories.',
-        image: '/images/night-garden.jpg',
+        image: asset('night-garden.jpg'),
         rotation: '-1.2deg',
       },
       {
@@ -126,7 +128,7 @@ export const birthdayContent = {
         title: 'Words Worth Keeping',
         caption: 'Little reminders tucked away for whenever you need a smile.',
         note: 'Every page of this keepsake album can easily hold your own photos and short messages.',
-        image: '/images/love-envelope.jpg',
+        image: asset('love-envelope.jpg'),
         rotation: '2.2deg',
       },
     ],
