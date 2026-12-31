@@ -19,8 +19,8 @@ export function MusicToggle({ isPlaying, onToggle }) {
       <button
         type="button"
         onClick={onToggle}
-        aria-label={isPlaying ? 'Mute background music' : 'Play background music'}
-        title={isPlaying ? 'Mute song' : 'Play song'}
+        aria-label={isPlaying ? 'संगीत बंद करो' : 'गाना चलाओ'}
+        title={isPlaying ? 'गाना बंद करो' : 'गाना चलाओ'}
         className={`relative flex items-center gap-2 rounded-full border px-3.5 py-2 text-xs font-semibold tracking-wide transition-all duration-300 active:scale-95 sm:px-4 sm:py-2.5 ${
           isPlaying
             ? 'border-pink-200/80 bg-gradient-to-r from-[#ff6fb5] via-[#a855f7] to-[#38bdf8] text-white shadow-[0_0_24px_rgba(255,111,181,0.65)]'
@@ -30,7 +30,7 @@ export function MusicToggle({ isPlaying, onToggle }) {
         {isPlaying ? (
           <>
             <Music className="h-3.5 w-3.5 sm:h-4 sm:w-4 animate-bounce" style={{ animationDuration: '1.8s' }} />
-            <span>Playing</span>
+            <span>बज रहा है</span>
             <span className="flex h-3.5 items-end gap-0.5" aria-hidden="true">
               {[0, 0.2, 0.38].map((delay, i) => (
                 <span
@@ -51,7 +51,7 @@ export function MusicToggle({ isPlaying, onToggle }) {
               <span className="relative inline-flex h-2 w-2 rounded-full bg-cyan-300" />
             </span>
             <VolumeX className="h-3.5 w-3.5 text-pink-200 sm:h-4 sm:w-4" />
-            <span>Play Song</span>
+            <span>गाना चलाओ</span>
           </>
         )}
       </button>

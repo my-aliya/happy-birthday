@@ -85,7 +85,7 @@ export function LittleThingsScene({ onNext }) {
         </div>
 
         <p className="mt-6 text-xs text-rose-100/55">
-          Tap any keepsake frame to peek inside
+          अंदर देखने के लिए किसी भी फ्रेम पर टैप करो
         </p>
 
         <div className="mt-8">
@@ -120,7 +120,7 @@ export function LittleThingsScene({ onNext }) {
               <button
                 type="button"
                 onClick={() => setSelectedMoment(null)}
-                aria-label="Close keepsake"
+                aria-label="बंद करो"
                 className="absolute top-3 right-3 z-10 flex h-8 w-8 items-center justify-center rounded-full bg-black/45 text-white backdrop-blur-md transition hover:bg-black/65"
               >
                 <X className="h-4 w-4" />

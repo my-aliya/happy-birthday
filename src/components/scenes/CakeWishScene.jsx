@@ -263,7 +263,7 @@ export function CakeWishScene({ onNext }) {
                 className="btn-magic inline-flex items-center gap-2.5 rounded-full px-8 py-3.5 text-sm sm:text-base"
               >
                 <Wind className="h-4 w-4 sm:h-5 sm:w-5" />
-                <span>{isBlowing ? 'Making a wish...' : buttonText}</span>
+                <span>{isBlowing ? 'दुआ माँग रहे हैं...' : buttonText}</span>
               </button>
               <span className="inline-flex items-center gap-1.5 text-xs text-rose-100/58">
                 <Flame className="h-3.5 w-3.5 text-amber-200/80" />

@@ -57,7 +57,7 @@ export function SpecialPersonScene({ onNext }) {
         <div className="mt-4 inline-flex items-center gap-2 rounded-full bg-white/65 px-3.5 py-1 text-xs font-medium text-[#6f3350] border border-[#be8664]/20">
           <Sparkles className="h-3.5 w-3.5 text-[#c58f65]" />
           <span>
-            {flippedIds.length} of {cards.length} notes opened
+            {cards.length} में से {flippedIds.length} नोट्स खोले गए
           </span>
         </div>
 
@@ -76,7 +76,7 @@ export function SpecialPersonScene({ onNext }) {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.1 + index * 0.08, duration: 0.6 }}
                 onClick={() => toggleCard(card.id)}
-                className="flip-perspective group h-52 w-full text-left focus:outline-none sm:h-56"
+                className="flip-perspective group h-60 w-full text-left focus:outline-none sm:h-64"
                 aria-label={`${card.title}. Tap to ${isFlipped ? 'flip back' : 'read note'}.`}
               >
                 <div className={`flip-inner ${isFlipped ? 'is-flipped' : ''}`}>
@@ -103,7 +103,7 @@ export function SpecialPersonScene({ onNext }) {
                     </div>
 
                     <div className="flex items-center justify-between text-[11px] font-medium text-[#9e6248]">
-                      <span>Tap to reveal</span>
+                      <span>देखने के लिए टैप करो</span>
                       <Sparkles className="h-3.5 w-3.5" />
                     </div>
                   </div>

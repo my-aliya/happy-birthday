@@ -42,7 +42,7 @@ export function HeroScene({ onNext }) {
             initial={{ opacity: 0, y: 22 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.28, duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-            className="font-display text-5xl font-semibold leading-[1.06] tracking-tight text-gradient-rosegold sm:text-6xl md:text-7xl"
+            className="font-display text-5xl font-semibold leading-[1.35] tracking-normal text-gradient-rosegold sm:text-6xl md:text-7xl"
           >
             {birthdayContent.hero.heading}
           </motion.h1>
@@ -111,7 +111,7 @@ export function HeroScene({ onNext }) {
             <div className="relative overflow-hidden rounded-t-[999px] rounded-b-2xl aspect-[4/5]">
               <img
                 src={birthdayContent.assets.cakeArt}
-                alt="Dreamy pastel floral birthday cake with glowing candles"
+                alt="चमकती मोमबत्तियों वाला खूबसूरत फूलों का जन्मदिन केक"
                 className="h-full w-full object-cover transition-transform duration-1000 hover:scale-105"
               />
               <div
@@ -127,7 +127,7 @@ export function HeroScene({ onNext }) {
             <div className="absolute bottom-6 left-1/2 flex -translate-x-1/2 items-center gap-1.5 rounded-full border border-white/25 bg-[#2c1021]/72 px-4 py-1.5 text-xs text-rose-100 backdrop-blur-md whitespace-nowrap">
               <Heart className="h-3 w-3 fill-rose-300 text-rose-200" />
               <span className="font-script text-sm text-rose-100">
-                Celebrating {birthdayContent.recipient.name}
+                {birthdayContent.recipient.name} का जश्न
               </span>
             </div>
           </div>

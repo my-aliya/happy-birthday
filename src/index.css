@@ -18,9 +18,9 @@
   --color-burgundy-900: #2f1021;
   --color-burgundy-950: #1c0814;
 
-  --font-display: "Cormorant Garamond", Georgia, serif;
-  --font-script: "Dancing Script", cursive;
-  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-display: "Noto Serif Devanagari", "Cormorant Garamond", Georgia, serif;
+  --font-script: "Noto Serif Devanagari", "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Noto Sans Devanagari", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
 }
 
 @layer base {
@@ -55,6 +55,11 @@
 }
 
 .text-gradient-rosegold {
+  display: inline-block;
+  padding-top: 0.24em;
+  padding-bottom: 0.16em;
+  margin-top: -0.16em;
+  line-height: 1.38;
   background: linear-gradient(120deg, #fff5eb 0%, #f5cbd4 32%, #e6d7fc 66%, #e8c2aa 100%);
   -webkit-background-clip: text;
   background-clip: text;
@@ -62,6 +67,11 @@
 }
 
 .text-gradient-burgundy {
+  display: inline-block;
+  padding-top: 0.24em;
+  padding-bottom: 0.16em;
+  margin-top: -0.16em;
+  line-height: 1.38;
   background: linear-gradient(120deg, #4b1b32 0%, #7d2d53 50%, #a2674c 100%);
   -webkit-background-clip: text;
   background-clip: text;

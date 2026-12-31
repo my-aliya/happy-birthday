@@ -66,7 +66,7 @@ export function LetterScene({ onNext }) {
           {heading}
         </h2>
         <p className="mt-2 text-sm text-[#6d3851]/80 sm:text-base">
-          {isOpen ? 'A note written just for your special day' : prompt}
+          {isOpen ? 'तुम्हारे खास दिन के लिए लिखा एक प्यारा संदेश' : prompt}
         </p>
 
         {/* Interactive Envelope + Letter Reveal */}
@@ -160,7 +160,7 @@ export function LetterScene({ onNext }) {
                     {/* To label */}
                     <div className="absolute bottom-4 left-1/2 -translate-x-1/2 text-center">
                       <span className="font-script text-xl text-[#7a3152]">
-                        For {birthdayContent.recipient.name}
+                        {birthdayContent.recipient.name} के लिए
                       </span>
                     </div>
                   </div>

@@ -17,7 +17,7 @@ export function SceneNav({
 
   return (
     <nav
-      aria-label="Birthday journey navigation"
+      aria-label="जन्मदिन सफ़र नेविगेशन"
       className="fixed bottom-4 left-1/2 z-40 flex -translate-x-1/2 items-center gap-1.5 rounded-full px-2.5 py-1.5 transition-all duration-300 sm:bottom-5 sm:gap-2 sm:px-3.5 sm:py-2"
       style={{
         background: isLight
@@ -37,7 +37,7 @@ export function SceneNav({
         type="button"
         disabled={!canGoBack}
         onClick={() => onSelectScene(currentScene - 1)}
-        aria-label="Previous scene"
+        aria-label="पिछला दृश्य"
         className={`flex h-7 w-7 items-center justify-center rounded-full transition disabled:opacity-25 ${
           isLight
             ? 'text-[#4b1b32] hover:bg-rose-100/70'
@@ -80,7 +80,7 @@ export function SceneNav({
         type="button"
         disabled={!canGoNext}
         onClick={() => onSelectScene(currentScene + 1)}
-        aria-label="Next scene"
+        aria-label="अगला दृश्य"
         className={`flex h-7 w-7 items-center justify-center rounded-full transition disabled:opacity-25 ${
           isLight
             ? 'text-[#4b1b32] hover:bg-rose-100/70'

@@ -89,14 +89,14 @@ export function OpeningGiftScene({ onComplete, onFirstInteract }) {
         transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
         className="relative z-10 max-w-lg"
       >
-        <p className="mb-2 inline-flex items-center gap-1.5 rounded-full border border-rose-200/25 bg-white/5 px-3.5 py-1 text-xs uppercase tracking-[0.22em] text-rose-200/90 backdrop-blur-md">
+        <p className="mb-2 inline-flex items-center gap-1.5 rounded-full border border-rose-200/25 bg-white/5 px-3.5 py-1 text-xs tracking-wider text-rose-200/90 backdrop-blur-md">
           <Sparkles className="h-3.5 w-3.5 text-amber-200" />
-          For {birthdayContent.recipient.name}
+          {birthdayContent.recipient.name} के लिए
         </p>
 
-        <h1 className="font-display mt-3 text-4xl font-semibold tracking-wide text-gradient-rosegold sm:text-5xl md:text-6xl">
+        <h1 className="font-display mt-3 text-4xl font-semibold leading-[1.35] tracking-normal text-gradient-rosegold sm:text-5xl md:text-6xl">
           {birthdayContent.opening.greeting}{' '}
-          <Heart className="mb-1 inline h-7 w-7 fill-rose-300/90 text-rose-200 sm:h-9 sm:w-9" />
+          <Heart className="mb-1 inline-block h-7 w-7 fill-rose-300/90 text-rose-200 align-middle sm:h-9 sm:w-9" />
         </h1>
         <p className="mt-2.5 text-base text-rose-100/82 sm:text-lg">
           {birthdayContent.opening.subtitle}
@@ -171,7 +171,7 @@ export function OpeningGiftScene({ onComplete, onFirstInteract }) {
         <motion.button
           type="button"
           onClick={handleOpen}
-          aria-label="Open your birthday gift"
+          aria-label="अपना जन्मदिन तोहफ़ा खोलो"
           animate={
             phase === 'idle'
               ? { y: [0, -10, 0] }

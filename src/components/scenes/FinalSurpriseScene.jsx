@@ -151,7 +151,7 @@ export function FinalSurpriseScene({ onReplay, onCelebrationChange }) {
                 <Heart className="h-8 w-8 fill-rose-200 text-rose-100" />
               </motion.div>
 
-              <h2 className="font-display text-4xl font-semibold leading-tight text-gradient-rosegold sm:text-5xl">
+              <h2 className="font-display text-4xl font-semibold leading-[1.35] text-gradient-rosegold sm:text-5xl">
                 {celebrationHeading}
               </h2>
 
@@ -227,7 +227,7 @@ export function FinalSurpriseScene({ onReplay, onCelebrationChange }) {
               <button
                 type="button"
                 onClick={() => setShowSecret(false)}
-                aria-label="Close secret message"
+                aria-label="गुप्त संदेश बंद करो"
                 className="absolute top-4 right-4 flex h-8 w-8 items-center justify-center rounded-full bg-white/10 text-rose-100 hover:bg-white/20"
               >
                 <X className="h-4 w-4" />
