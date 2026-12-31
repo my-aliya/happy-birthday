@@ -7,6 +7,8 @@
  * 3. Never autoplays without user interaction.
  */
 
+const SONG_START_SECONDS = 29;
+
 class SoundEngine {
   constructor() {
     this.ctx = null;
@@ -16,6 +18,7 @@ class SoundEngine {
     this.melodyTimer = null;
     this.stepIndex = 0;
     this.hasUnlocked = false;
+    this.hasInitializedStart = false;
   }
 
   ensureContext() {
@@ -38,10 +41,32 @@ class SoundEngine {
   ensureAudioElement() {
     if (typeof window === 'undefined') return null;
     if (!this.audioEl) {
-      this.audioEl = new Audio(`${import.meta.env.BASE_URL}music.mp3`);
-      this.audioEl.loop = true;
-      this.audioEl.preload = 'metadata';
-      this.audioEl.volume = 0.55;
+      const audio = new Audio(`${import.meta.env.BASE_URL}music.mp3`);
+      audio.preload = 'metadata';
+      audio.volume = 0.55;
+
+      const seekToStart = () => {
+        if (!this.hasInitializedStart && audio.readyState >= 1) {
+          audio.currentTime =
+            audio.duration && audio.duration > SONG_START_SECONDS
+              ? SONG_START_SECONDS
+              : 0;
+          this.hasInitializedStart = true;
+        }
+      };
+
+      audio.addEventListener('loadedmetadata', seekToStart);
+      audio.addEventListener('ended', () => {
+        audio.currentTime =
+          audio.duration && audio.duration > SONG_START_SECONDS
+            ? SONG_START_SECONDS
+            : 0;
+        if (!this.isMuted) {
+          audio.play().catch(() => {});
+        }
+      });
+
+      this.audioEl = audio;
     }
     return this.audioEl;
   }
@@ -97,7 +122,21 @@ class SoundEngine {
 
     const audio = this.ensureAudioElement();
     if (audio) {
+      if (!this.hasInitializedStart && audio.readyState >= 1) {
+        audio.currentTime =
+          audio.duration && audio.duration > SONG_START_SECONDS
+            ? SONG_START_SECONDS
+            : 0;
+        this.hasInitializedStart = true;
+      }
       audio.play().then(() => {
+        if (!this.hasInitializedStart && audio.readyState >= 1) {
+          audio.currentTime =
+            audio.duration && audio.duration > SONG_START_SECONDS
+              ? SONG_START_SECONDS
+              : 0;
+          this.hasInitializedStart = true;
+        }
         // Custom music.mp3 is playing cleanly — ensure synth fallback is stopped
         if (this.melodyTimer) {
           window.clearInterval(this.melodyTimer);
